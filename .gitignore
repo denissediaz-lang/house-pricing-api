@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Entornos
+.env
+.venv/
+venv/
+
+# Modelo exportado (se genera con scripts/export_champion.py)
+/models/*
+!/models/.gitkeep
+
+# Editor
+.vscode/
