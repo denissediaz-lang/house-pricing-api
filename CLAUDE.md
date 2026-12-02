@@ -32,7 +32,7 @@ La usuaria pidió estas reglas en el proyecto del modelo y aplican aquí:
 - **Endpoints:** una casa (`POST /predictions`) y varias (`POST /predictions/batch`, máximo 1,000).
 - **Vacíos permitidos:** las 30 variables son opcionales. El esquema rechaza categorías fuera del diccionario y campos desconocidos (`extra="forbid"`), para que un nombre mal escrito no se convierta en un vacío.
 - **Entorno:** `env_house_pricing`.
-- **GitHub:** se publica; falta definir el nombre y la visibilidad del repositorio.
+- **GitHub:** repositorio público. Lo crea la usuaria en github.com (vacío) y pasa la URL para conectar el remoto; `gh` no está instalado.
 
 ## Estructura
 
